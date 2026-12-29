@@ -1,28 +1,29 @@
-choice =" "
-while choice !="0" :
- print("=== CALCULATOR ===")
- print("1. Add")
- print("2. Subtract")
- print("3. Multiply")
- print("4. Divide")
- print("0. Exit")
+choice = ""
 
-choice = input("Choose an option: ")
-print(f"You chose: {choice}")
+while choice != "0":
+    print("=== CALCULATOR ===")
+    print("1. Add")
+    print("2. Subtract")
+    print("3. Multiply")
+    print("4. Divide")
+    print("0. Exit")
 
-if choice in ["1", "2", "3", "4"]:
-    a = float(input("First number: "))
-    b = float(input("Second number: "))
+    choice = input("Choose an option: ")
 
-    match choice:
-        case "1":
-            print("Result:", a + b)
-        case "2":
-            print("Result:", a - b)
-        case "3":
-            print("Result:", a * b)
-        case "4":
-            if b != 0:
-                print("Result:", a / b)
-            else:
-                print("Error: cannot divide by zero")
+    # For choices 1–4: read the numbers and calculate the result
+    if choice in ["1", "2", "3", "4"]:
+        a = float(input("First number: "))
+        b = float(input("Second number: "))
+
+        match choice:
+            case "1":
+                print("Result:", a + b)
+            case "2":
+                print("Result:", a - b)
+            case "3":
+                print("Result:", a * b)
+            case "4":
+                if b != 0:
+                    print("Result:", a / b)
+                else:
+                    print("Error: cannot divide by zero")
